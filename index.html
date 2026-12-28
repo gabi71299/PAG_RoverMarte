@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bola rodando - Three.js</title>
+  <style>
+    /* Quitamos márgenes para que el canvas ocupe toda la ventana */
+    body { margin: 0; overflow: hidden; }
+    #ayuda {
+      position: fixed; top: 10px; left: 10px; padding: 8px 12px;
+      font: 14px sans-serif; color: #fff; background: rgba(0,0,0,0.45); border-radius: 6px;
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- El importmap le dice al navegador dónde encontrar "three" cuando hacemos: import ... from 'three' -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="ayuda"><b>Rover</b>: ↑ ↓ avanzar / retroceder · ← → girar · Espacio: luces<br><b>Brazo</b>: A / D girar · W / S hombro · Shift + W / S codo<br><b>Pinza</b>: R abrir · E cerrar (agarra las rocas claras pequeñas)<br><b>Cámara</b>: arrastrar ratón = girar · rueda = zoom · C: seguir / libre</div>
+  <!-- Cargamos nuestro código como módulo ES -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
